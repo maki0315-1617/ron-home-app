@@ -12,6 +12,7 @@ const LINK_URLS = {
     "https://noto-musice-collection.vercel.app/",
     "https://ron-makino.vercel.app/",
     BRAIN_CLUB_URL,
+    "https://ron-pdf-scan.vercel.app/",
   ],
   workers: ["https://rongokiv2.ronron201907.workers.dev/"],
   render: ["https://my-js-page.onrender.com/", "https://zeikin-calc.onrender.com/"],
@@ -19,6 +20,7 @@ const LINK_URLS = {
     "https://beatle-noto-ogi.figma.site/",
     "https://mace-walk-72354966.figma.site/",
     "https://remix-cub-59409977.figma.site/",
+    "https://create-blurry-92705709.figma.site/#import",
   ],
 };
 
@@ -58,6 +60,7 @@ const content = {
     scrollTop: "ページトップへ戻る",
     lastChecked: "最終確認",
     history: [
+      "2026/12/27: Ron Scan を Vercel と Figma の一覧に追加しました。",
       "2026/09/27: ヘッダーを会社ロゴに整え、フッターに会社バナーを追加しました。",
       "2026/08/13: 共有ページ一覧を追加し、report.html への導線を分かりやすくしました。",
       "2026/08/11: 「更新履歴」表示を追加しました。",
@@ -89,6 +92,7 @@ const content = {
       { title: "🎵 能登衆音楽コレクション（Vercel版）", desc: "能登衆の音楽をまとめたコレクションサイト。" },
       { title: "🐾 ロン君大好き！！", desc: "ロン君への愛情がたっぷり詰まった特設サイト！" },
       { title: "🍵 茶話会・みんなで脳活", desc: "チャットグループで仲間と脳活。無料、インストール不要、個人情報の収集なし。" },
+      { title: "📄 Ron Scan", desc: "書類や写真をスキャンし、ページを整えてPDFを作成・共有できます。日本語の文字読み取りにも対応しています。" },
     ],
     workersLinks: [
       { title: "🐛 ロン君のゴキ退 Ver2", desc: "Cloudflare Workersで動くロン君のゴキ退治 Ver2。" },
@@ -101,6 +105,7 @@ const content = {
       { title: "🎵 能登衆音楽コレクション（Figma）", desc: "Figmaで作成した音楽コレクションサイト。" },
       { title: "💰 ロン君消費税計算サイト（Figma）", desc: "Figmaで作成した消費税計算サイト。" },
       { title: "🍵 茶話会・みんなで脳活", desc: "チャットグループで仲間と脳活。無料、インストール不要、個人情報の収集なし。" },
+      { title: "📄 Ron Scan", desc: "Figmaで作成した、書類スキャンとPDF作成の画面です。" },
     ],
     sectionLabels: { vercel: "🚀 Vercel", workers: "☁️ Cloudflare Workers", render: "⚙ Render", figma: "🎨 Figma" },
   },
@@ -138,6 +143,7 @@ const content = {
     scrollTop: "Back to top",
     lastChecked: "Last checked",
     history: [
+      "2026/12/27: Added Ron Scan to the Vercel and Figma lists.",
       "2026/09/27: Aligned the header with the company logo and added the company banner to the footer.",
       "2026/08/13: Added shared pages section and clearer link to report.html.",
       "2026/08/11: Added changelog display.",
@@ -169,6 +175,7 @@ const content = {
       { title: "🎵 Noto music collection (Vercel)", desc: "Collection of Noto community music." },
       { title: "🐾 We love Ron!!", desc: "A fan site full of love for Ron!" },
       { title: "🍵 Tea chat & brain training", desc: "Brain training with friends in a chat group. Free, no install, and no personal data collected." },
+      { title: "📄 Ron Scan", desc: "Scan documents or photos, arrange the pages, and create a PDF to save or share. Japanese text recognition is included." },
     ],
     workersLinks: [
       { title: "🐛 Ron's roach patrol Ver2", desc: "Roach patrol v2 on Cloudflare Workers." },
@@ -181,6 +188,7 @@ const content = {
       { title: "🎵 Noto music collection (Figma)", desc: "Music collection site made in Figma." },
       { title: "💰 Tax calculator (Figma)", desc: "Tax calculator prototype in Figma." },
       { title: "🍵 Tea chat & brain training", desc: "Brain training with friends in a chat group. Free, no install, and no personal data collected." },
+      { title: "📄 Ron Scan", desc: "Figma screen for document scanning and PDF creation." },
     ],
     sectionLabels: { vercel: "🚀 Vercel", workers: "☁️ Cloudflare Workers", render: "⚙ Render", figma: "🎨 Figma" },
   },
