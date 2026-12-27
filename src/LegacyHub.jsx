@@ -494,12 +494,12 @@ export default function LegacyHub() {
             key={idx}
             className="link-card"
             style={{
-              backgroundColor: "#fff",
+              backgroundColor: link.bg || "#fff",
               padding: "20px",
               borderRadius: "12px",
               marginBottom: "15px",
               boxShadow: "0 4px 10px rgba(0,0,0,0.05)",
-              border: "2px solid #eee",
+              border: `2px solid ${link.border || "#eee"}`,
             }}
           >
             <h4 style={{ marginBottom: "8px" }}>{link.title}</h4>
@@ -531,12 +531,12 @@ export default function LegacyHub() {
             key={idx}
             className="link-card"
             style={{
-              backgroundColor: "#fff",
+              backgroundColor: link.bg || "#fff",
               padding: "20px",
               borderRadius: "12px",
               marginBottom: "15px",
               boxShadow: "0 4px 10px rgba(0,0,0,0.05)",
-              border: "2px solid #eee",
+              border: `2px solid ${link.border || "#eee"}`,
             }}
           >
             <h4 style={{ marginBottom: "8px" }}>{link.title}</h4>
@@ -568,12 +568,12 @@ export default function LegacyHub() {
             key={idx}
             className="link-card"
             style={{
-              backgroundColor: "#fff",
+              backgroundColor: link.bg || "#fff",
               padding: "20px",
               borderRadius: "12px",
               marginBottom: "15px",
               boxShadow: "0 4px 10px rgba(0,0,0,0.05)",
-              border: "2px solid #eee",
+              border: `2px solid ${link.border || "#eee"}`,
             }}
           >
             <h4 style={{ marginBottom: "8px" }}>{link.title}</h4>
@@ -605,12 +605,12 @@ export default function LegacyHub() {
             key={idx}
             className="link-card"
             style={{
-              backgroundColor: "#fff",
+              backgroundColor: link.bg || "#fff",
               padding: "20px",
               borderRadius: "12px",
               marginBottom: "15px",
               boxShadow: "0 4px 10px rgba(0,0,0,0.05)",
-              border: "2px solid #eee",
+              border: `2px solid ${link.border || "#eee"}`,
             }}
           >
             <h4 style={{ marginBottom: "8px" }}>{link.title}</h4>

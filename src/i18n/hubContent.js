@@ -194,8 +194,33 @@ const content = {
   },
 };
 
+const APP_BACKGROUNDS = {
+  "https://my-js-page.vercel.app": { bg: "#f3e8ff", border: "#d8b4fe" },
+  "https://my-js-page.onrender.com/": { bg: "#f3e8ff", border: "#d8b4fe" },
+  "https://my-react-app-topaz-iota.vercel.app/": { bg: "#fce7f3", border: "#f9a8d4" },
+  "https://my-ron-game1-app.vercel.app/": { bg: "#ecfccb", border: "#bef264" },
+  "https://rongokiv2.ronron201907.workers.dev/": { bg: "#ecfccb", border: "#bef264" },
+  "https://ronron-app.vercel.app/": { bg: "#e0f2fe", border: "#7dd3fc" },
+  [DEMO_APP_URL]: { bg: "#dcfce7", border: "#86efac" },
+  "https://ron-voise-app.vercel.app": { bg: "#ffedd5", border: "#fdba74" },
+  "https://zeikin-calc.vercel.app/": { bg: "#fef9c3", border: "#fde047" },
+  "https://zeikin-calc.onrender.com/": { bg: "#fef9c3", border: "#fde047" },
+  "https://mace-walk-72354966.figma.site/": { bg: "#fef9c3", border: "#fde047" },
+  "https://noto-musice-collection.vercel.app/": { bg: "#e0e7ff", border: "#a5b4fc" },
+  "https://beatle-noto-ogi.figma.site/": { bg: "#e0e7ff", border: "#a5b4fc" },
+  "https://ron-makino.vercel.app/": { bg: "#ffe4e6", border: "#fda4af" },
+  [BRAIN_CLUB_URL]: { bg: "#ccfbf1", border: "#5eead4" },
+  "https://remix-cub-59409977.figma.site/": { bg: "#ccfbf1", border: "#5eead4" },
+  "https://ron-pdf-scan.vercel.app/": { bg: "#cffafe", border: "#67e8f9" },
+  "https://create-blurry-92705709.figma.site/#import": { bg: "#cffafe", border: "#67e8f9" },
+};
+
 function attachUrls(items, urls) {
-  return items.map((item, i) => ({ ...item, url: urls[i] }));
+  return items.map((item, i) => {
+    const url = urls[i];
+    const tone = APP_BACKGROUNDS[url] || { bg: "#fff", border: "#eee" };
+    return { ...item, url, bg: tone.bg, border: tone.border };
+  });
 }
 
 export function getHubContent(locale) {
